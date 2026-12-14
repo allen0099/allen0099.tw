@@ -1,0 +1,29 @@
+---
+layout: ../layouts/Base.astro
+title: allen0099
+description: Backend / DevOps engineer in Taiwan.
+---
+
+# Hi, I am allen0099.
+
+Backend / DevOps engineer at the [Institute for Information Industry](https://www.iii.org.tw/en), Taiwan.
+I also contribute Traditional Chinese translations to [Keycloak](https://github.com/keycloak/keycloak).
+
+## Projects
+
+- **[北市大選課小幫手 (UTaipei Course Helper)](https://utc.allen0099.tw/)** — Course search and timetable planner for University of Taipei students, with clash detection and `.ics` export. Serverless: a scheduled crawler publishes JSON to GitHub Pages.
+- **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — ALTCHA proof-of-work CAPTCHA for Keycloak login and password reset, no secret keys or third-party services.
+- **[FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)** — A caching library for FastAPI with Cache-Control, ETag and Memory / Redis backends. Published on PyPI as `fastapi-cachex`.
+- **[Keycloak](https://github.com/keycloak/keycloak)** — Added Traditional Chinese support upstream and led the migration to `zh-Hant` / `zh-Hans` locale codes.
+
+## Tech stack
+
+- **Languages:** Python, TypeScript, JavaScript, PHP, C#, HTML, CSS
+- **Frameworks:** FastAPI, Flask, Django, SQLAlchemy, Next.js, .NET, Tailwind CSS
+- **DevOps:** Linux, Bash, Docker, Kubernetes, GitLab CI, Nginx, PostgreSQL
+
+## Contact
+
+- GitHub: [allen0099](https://github.com/allen0099)
+- Telegram: [@allen0099](https://t.me/allen0099)
+- Email: [hi@allen0099.tw](mailto:hi@allen0099.tw)

@@ -1,0 +1,76 @@
+:root {
+  --fg: #1f2328;
+  --muted: #656d76;
+  --border: #d0d7de;
+  --accent: #0969da;
+  --bg: #ffffff;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 2rem 1.25rem 4rem;
+  font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+header nav {
+  display: flex;
+  gap: 1.25rem;
+  padding-bottom: 1rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--border);
+}
+header nav a:first-child { font-weight: 600; margin-right: auto; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 1rem; }
+h2 {
+  font-size: 1.25rem;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+h3 { font-size: 1.05rem; margin: 1.5rem 0 0.25rem; }
+h3 + p { color: var(--muted); margin-top: 0; }
+
+ul { padding-left: 1.25rem; }
+li + li { margin-top: 0.25rem; }
+
+code {
+  font-size: 0.9em;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: #f6f8fa;
+}
+
+footer {
+  margin-top: 4rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.link-btn {
+  font: inherit;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.link-btn:hover { text-decoration: underline; }
+
+/* 瀏覽器「列印 → 存成 PDF」用 */
+@media print {
+  header, footer, .no-print { display: none; }
+  body { max-width: none; padding: 0; font-size: 11pt; }
+  a { color: inherit; }
+  h2 { break-after: avoid; }
+  h3 { break-after: avoid; }
+}

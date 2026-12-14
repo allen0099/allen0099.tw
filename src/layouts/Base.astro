@@ -1,0 +1,27 @@
+---
+import '../styles/global.css';
+
+const { frontmatter } = Astro.props;
+---
+
+<html lang={frontmatter.lang ?? 'en'}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{frontmatter.title}</title>
+    <meta name="description" content={frontmatter.description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/">allen0099</a>
+        <a href="/resume">Resume</a>
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>© {new Date().getFullYear()} allen0099</footer>
+  </body>
+</html>
