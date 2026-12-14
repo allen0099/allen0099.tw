@@ -12,9 +12,10 @@ I also contribute Traditional Chinese translations to [Keycloak](https://github.
 ## Projects
 
 - **[北市大選課小幫手 (UTaipei Course Helper)](https://utc.allen0099.tw/)** — Course search and timetable planner for University of Taipei students, with clash detection and `.ics` export. Serverless: a scheduled crawler publishes JSON to GitHub Pages.
-- **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — ALTCHA proof-of-work CAPTCHA for Keycloak login and password reset, no secret keys or third-party services.
 - **[FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)** — A caching library for FastAPI with Cache-Control, ETag and Memory / Redis backends. Published on PyPI as `fastapi-cachex`.
 - **[Keycloak](https://github.com/keycloak/keycloak)** — Added Traditional Chinese support upstream and led the migration to `zh-Hant` / `zh-Hans` locale codes.
+- **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — ALTCHA proof-of-work CAPTCHA for Keycloak login and password reset, no secret keys or third-party services.
+- **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — Keycloak event listener that posts signed user and admin events to your HTTP endpoint (Standard Webhooks), sent after commit so it never slows down a login.
 
 ## Tech stack
 

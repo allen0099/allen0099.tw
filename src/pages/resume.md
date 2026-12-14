@@ -72,6 +72,7 @@ description: allen0099 的履歷，後端／維運工程師。
 - **[FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)** — 發佈於 PyPI（`fastapi-cachex`）的 FastAPI 快取套件，支援 Cache-Control、ETag／304、依路由或 tag 失效、Memory／Redis 後端，並維護中英文文件
 - **[Keycloak](https://github.com/keycloak/keycloak)** — 官方繁體中文語系貢獻者，4 個 PR 已合併：新增繁體中文支援（2024），並推動語系代碼遷移至 zh-Hant／zh-Hans（2025）；另開發與 Weblate 雙向同步、檢查中國大陸用語的翻譯輔助工具
 - **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — 以 Java 開發的 Keycloak 擴充，為登入及重設密碼加入 ALTCHA proof-of-work CAPTCHA，不需 secret key 或第三方服務
+- **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — 以 Java 開發的 Keycloak event listener，將使用者與管理事件以 Standard Webhooks 格式簽章後推送到指定 HTTP 端點；於交易提交後由背景執行緒送出，不影響登入速度
 - **[blacklist](https://github.com/allen0099/blacklist)** — 以 Go 開發的 CLI，用 gitignore 語法過濾目錄，輸出可直接接 tar、rsync，或在 CI 中作為檢查
 
 ## 專案經驗
