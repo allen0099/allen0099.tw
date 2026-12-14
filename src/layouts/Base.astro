@@ -2,6 +2,7 @@
 import '../styles/global.css';
 
 const { frontmatter } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <html lang={frontmatter.lang ?? 'en'}>
@@ -11,6 +12,14 @@ const { frontmatter } = Astro.props;
     <title>{frontmatter.title}</title>
     <meta name="description" content={frontmatter.description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href={url} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="allen0099" />
+    <meta property="og:title" content={frontmatter.title} />
+    <meta property="og:description" content={frontmatter.description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={frontmatter.lang === 'zh-Hant' ? 'zh_TW' : 'en_US'} />
+    <meta name="twitter:card" content="summary" />
   </head>
   <body>
     <header>

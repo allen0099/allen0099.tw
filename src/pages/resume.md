@@ -79,13 +79,6 @@ description: allen0099 的履歷，後端／維運工程師。
 
 ## 專案經驗
 
-### HITCON 駭客喵喵 Telegram Bot
-
-2021 年 5 月 – 2021 年 11 月
-
-- 利用第三方套件串接 Telegram API 獲取用戶資料，撰寫自動回覆的 ChatBot
-- 整合傳統所使用的線上聊天平台 IRC 和 Telegram，讓使用者能在單一平台獲得良好體驗
-
 ### [北市大選課小幫手](https://utc.allen0099.tw/)
 
 2021 年 6 月 – 現在（持續開發中）
@@ -94,6 +87,13 @@ description: allen0099 的履歷，後端／維運工程師。
 - 2021 年以 Python requests、lxml 爬蟲搭配 Flask 完成第一版；2025 年改寫為不需後端伺服器的架構
 - 爬蟲（[utaipei-course-crawler](https://github.com/allen0099/utaipei-course-crawler)，TypeScript、cheerio）由 GitHub Actions 排程抓取課程、教師、地點、行事曆與公告，輸出 JSON 發布到 GitHub Pages
 - 前端（[utaipei-course-web](https://github.com/allen0099/utaipei-course-web)）以 React 19、Vite、HeroUI、Tailwind CSS 開發，支援 PWA、匯出 `.ics` 行事曆與課表圖片，並於建置時為各路由產生 Open Graph 靜態頁
+
+### HITCON 駭客喵喵 Telegram Bot
+
+2021 年 5 月 – 2021 年 11 月
+
+- 利用第三方套件串接 Telegram API 獲取用戶資料，撰寫自動回覆的 ChatBot
+- 整合傳統所使用的線上聊天平台 IRC 和 Telegram，讓使用者能在單一平台獲得良好體驗
 
 ## 演講經歷
 
