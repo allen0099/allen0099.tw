@@ -16,6 +16,7 @@ I also contribute Traditional Chinese translations to [Keycloak](https://github.
 - **[Keycloak](https://github.com/keycloak/keycloak)** — Added Traditional Chinese support upstream and led the migration to `zh-Hant` / `zh-Hans` locale codes.
 - **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — ALTCHA proof-of-work CAPTCHA for Keycloak login and password reset, no secret keys or third-party services.
 - **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — Keycloak event listener that posts signed user and admin events to your HTTP endpoint (Standard Webhooks), sent after commit so it never slows down a login.
+- **[keycloak-min-password-spi](https://github.com/allen0099/keycloak-min-password-spi)** — Minimum password age policy for Keycloak: blocks password changes when the current one is too new, while admin resets and temporary passwords are exempt.
 
 ## Tech stack
 
