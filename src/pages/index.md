@@ -17,12 +17,7 @@ I also contribute Traditional Chinese translations to [Keycloak](https://github.
 - **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — ALTCHA proof-of-work CAPTCHA for Keycloak login and password reset, no secret keys or third-party services.
 - **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — Keycloak event listener that posts signed user and admin events to your HTTP endpoint (Standard Webhooks), sent after commit so it never slows down a login.
 - **[keycloak-min-password-spi](https://github.com/allen0099/keycloak-min-password-spi)** — Minimum password age policy for Keycloak: blocks password changes when the current one is too new, while admin resets and temporary passwords are exempt.
-
-## Tech stack
-
-- **Languages:** Python, TypeScript, JavaScript, PHP, C#, HTML, CSS
-- **Frameworks:** FastAPI, Flask, Django, SQLAlchemy, Next.js, .NET, Tailwind CSS
-- **DevOps:** Linux, Bash, Docker, Kubernetes, GitLab CI, Nginx, PostgreSQL
+- **[64Gram](https://github.com/TDesktop-x64/tdesktop)** — Contributed 9 merged features and fixes to this unofficial Telegram Desktop client (C++ / Qt), including screenshot mode, quick forward with Ctrl, and drag-and-drop folder reordering.
 
 ## Contact
 

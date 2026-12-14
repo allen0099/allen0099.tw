@@ -74,6 +74,7 @@ description: allen0099 的履歷，後端／維運工程師。
 - **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — 以 Java 開發的 Keycloak 擴充，為登入及重設密碼加入 ALTCHA proof-of-work CAPTCHA，不需 secret key 或第三方服務
 - **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — 以 Java 開發的 Keycloak event listener，將使用者與管理事件以 Standard Webhooks 格式簽章後推送到指定 HTTP 端點；於交易提交後由背景執行緒送出，不影響登入速度
 - **[keycloak-min-password-spi](https://github.com/allen0099/keycloak-min-password-spi)** — 以 Java 開發的 Keycloak 密碼原則擴充，加入「密碼最短使用期限」，在期限內禁止使用者再次變更密碼；管理員重設與臨時密碼不受限制
+- **[64Gram](https://github.com/TDesktop-x64/tdesktop)** — 非官方 Telegram 桌面客戶端（C++／Qt，3k+ stars），9 個 PR 已合併：截圖模式、按住 Ctrl 快速轉傳、資料夾拖曳排序、全域搜尋快捷鍵等
 - **[blacklist](https://github.com/allen0099/blacklist)** — 以 Go 開發的 CLI，用 gitignore 語法過濾目錄，輸出可直接接 tar、rsync，或在 CI 中作為檢查
 
 ## 專案經驗
@@ -100,13 +101,13 @@ description: allen0099 的履歷，後端／維運工程師。
 
 ## 專長與技能
 
-- **程式語言：** Python、Go、TypeScript、Shell Script、Java
-- **前端框架：** React.js、Next.js、Vue 3
-- **後端框架：** FastAPI、Flask、taskiq
-- **資料庫與 ORM：** PostgreSQL（Patroni、pgBackRest）、Redis（Sentinel）、SQLAlchemy、SQLModel
-- **系統維護：** Linux、Docker、Docker Compose、Docker Swarm、Kubernetes（RKE2、Longhorn、Rancher）、Traefik、Nginx
-- **CI/CD 與監控：** GitLab CI、Prometheus、Loki、OpenTelemetry
-- **身分與資安：** Keycloak、SonarQube、Semgrep、Syft／Grype、ClamAV
+- **後端：** Python（FastAPI、Flask、SQLAlchemy／SQLModel、taskiq）
+- **資料庫：** PostgreSQL（Patroni 高可用、pgBackRest 備份還原）、Redis（Sentinel）
+- **容器與維運：** Linux、Docker（Compose、Swarm）、Kubernetes（RKE2、Rancher、Longhorn）、Traefik、Nginx
+- **CI/CD 與可觀測性：** GitLab CI、Renovate、Prometheus、Loki、OpenTelemetry
+- **身分驗證：** Keycloak（SSO 整合、SPI 擴充開發）
+- **資安掃描：** SonarQube、Semgrep、Syft／Grype（SAST、SBOM）
+- **其他語言：** Go、TypeScript（React、Next.js、Vue 3）、Java、C++、Shell Script
 
 ## 學歷
 
