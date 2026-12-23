@@ -1,0 +1,4 @@
+# 一併安裝 WASI binding，讓沒有 AVX 的 CPU 也能本機 build
+supportedArchitectures:
+  os: [current]
+  cpu: [current, wasm32]
