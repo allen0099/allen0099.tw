@@ -1,7 +1,8 @@
 ---
 import '../styles/global.css';
 
-const { frontmatter } = Astro.props;
+const { frontmatter, headings = [] } = Astro.props;
+const toc = frontmatter.toc ? headings.filter((h) => h.depth === 2) : [];
 const url = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -12,6 +13,9 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <title>{frontmatter.title}</title>
     <meta name="description" content={frontmatter.description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#f3cdc0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#47302a" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href={url} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="allen0099" />
@@ -25,9 +29,14 @@ const url = new URL(Astro.url.pathname, Astro.site);
     <header>
       <nav>
         <a href="/">allen0099</a>
-        <a href="/resume">Resume</a>
+        <a href="/resume" aria-current={Astro.url.pathname.startsWith('/resume') ? 'page' : undefined}>Resume</a>
       </nav>
     </header>
+    {toc.length > 0 && (
+      <nav class="toc" aria-label="章節目錄">
+        <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+      </nav>
+    )}
     <main>
       <slot />
     </main>

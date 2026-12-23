@@ -1,6 +1,7 @@
 ---
 layout: ../layouts/Base.astro
 lang: zh-Hant
+toc: true
 title: 履歷 — allen0099
 description: allen0099 的履歷，後端／維運工程師。
 ---
@@ -15,9 +16,7 @@ description: allen0099 的履歷，後端／維運工程師。
 
 ## 工作經驗
 
-### 後端／維運工程師 — 易勝資訊（資訊工業策進會）
-
-2022 年 9 月 – 現在
+### 後端／維運工程師 — 易勝資訊（資訊工業策進會） <small>2022 年 9 月 – 現在</small>
 
 - DevSecOps 整合平台後端
   - v2 正式版（Flask）：
@@ -42,9 +41,7 @@ description: allen0099 的履歷，後端／維運工程師。
   - 導入自架 Renovate 自動更新各專案相依套件，並建立內部 npm／PyPI 套件庫，統一加上 SAST、Secret Detection 與相依套件稽核
   - 支援部門內其他專案的部署與維運：建立部署腳本與自動部署 CI、AWS ECS 部署流程，以及 Keycloak 登入主題的建置與上線
 
-### 助理工程師 — 財團法人電信技術中心 國家通訊領域軟體安全實驗室
-
-2021 年 9 月 – 2022 年 9 月
+### 助理工程師 — 財團法人電信技術中心 國家通訊領域軟體安全實驗室 <small>2021 年 9 月 – 2022 年 9 月</small>
 
 - 開發國家通訊領域軟體安全 SSDLC 檢測平台
   - 以 Django REST framework 開發 RESTful API，以提供標準 JSON 格式資料
@@ -57,9 +54,7 @@ description: allen0099 的履歷，後端／維運工程師。
 - 資安檢測工具研究
   - 熟悉 WhiteSource、Seeker 等 SCA、SAST、IAST 軟體安全開發相關檢測工具使用及報告分析
 
-### 後端工程師 — 淡江大學總務處
-
-2020 年 6 月 – 2021 年 3 月
+### 後端工程師 — 淡江大學總務處 <small>2020 年 6 月 – 2021 年 3 月</small>
 
 - 架設校務學士服租借系統
   - 利用 PHP Laravel 進行後端邏輯處理並運用 MySQL 資料庫串接，配合前端進行系統開發
@@ -70,7 +65,7 @@ description: allen0099 的履歷，後端／維運工程師。
 ## 開源貢獻
 
 - **[FastAPI-CacheX](https://github.com/allen0099/FastAPI-CacheX)** — 發佈於 PyPI（`fastapi-cachex`）的 FastAPI 快取套件，支援 Cache-Control、ETag／304、依路由或 tag 失效、Memory／Redis 後端，並維護中英文文件
-- **[Keycloak](https://github.com/keycloak/keycloak)** — 官方繁體中文語系貢獻者，4 個 PR 已合併：新增繁體中文支援（2024），並推動語系代碼遷移至 zh-Hant／zh-Hans（2025）；另開發與 Weblate 雙向同步、檢查中國大陸用語的翻譯輔助工具
+- **[Keycloak](https://github.com/keycloak/keycloak)** — 官方繁體中文語系維護者，4 個 PR 已合併：新增繁體中文支援、修正管理介面在非英文語系下的按鈕文字截斷（2024），並推動語系代碼遷移至 zh-Hant／zh-Hans，實作舊代碼的相容 fallback（2025）；另開發與 Weblate 雙向同步、檢查中國大陸用語的翻譯輔助工具
 - **[keycloak-altcha](https://github.com/allen0099/keycloak-altcha)** — 以 Java 開發的 Keycloak 擴充，為登入及重設密碼加入 ALTCHA proof-of-work CAPTCHA，不需 secret key 或第三方服務
 - **[keycloak-event-webhook](https://github.com/allen0099/keycloak-event-webhook)** — 以 Java 開發的 Keycloak event listener，將使用者與管理事件以 Standard Webhooks 格式簽章後推送到指定 HTTP 端點；於交易提交後由背景執行緒送出，不影響登入速度
 - **[keycloak-min-password-spi](https://github.com/allen0099/keycloak-min-password-spi)** — 以 Java 開發的 Keycloak 密碼原則擴充，加入「密碼最短使用期限」，在期限內禁止使用者再次變更密碼；管理員重設與臨時密碼不受限制
@@ -79,18 +74,14 @@ description: allen0099 的履歷，後端／維運工程師。
 
 ## 專案經驗
 
-### [北市大選課小幫手](https://utc.allen0099.tw/)
-
-2021 年 6 月 – 現在（持續開發中）
+### [北市大選課小幫手](https://utc.allen0099.tw/) <small>2021 年 6 月 – 現在（持續開發中）</small>
 
 - 臺北市立大學的課程查詢與排課工具：課程搜尋、我的課表與衝堂偵測、教師／班級／地點課表、校園行事曆與校園地圖
 - 2021 年以 Python requests、lxml 爬蟲搭配 Flask 完成第一版；2025 年改寫為不需後端伺服器的架構
 - 爬蟲（[utaipei-course-crawler](https://github.com/allen0099/utaipei-course-crawler)，TypeScript、cheerio）由 GitHub Actions 排程抓取課程、教師、地點、行事曆與公告，輸出 JSON 發布到 GitHub Pages
 - 前端（[utaipei-course-web](https://github.com/allen0099/utaipei-course-web)）以 React 19、Vite、HeroUI、Tailwind CSS 開發，支援 PWA、匯出 `.ics` 行事曆與課表圖片，並於建置時為各路由產生 Open Graph 靜態頁
 
-### HITCON 駭客喵喵 Telegram Bot
-
-2021 年 5 月 – 2021 年 11 月
+### HITCON 駭客喵喵 Telegram Bot <small>2021 年 5 月 – 2021 年 11 月</small>
 
 - 利用第三方套件串接 Telegram API 獲取用戶資料，撰寫自動回覆的 ChatBot
 - 整合傳統所使用的線上聊天平台 IRC 和 Telegram，讓使用者能在單一平台獲得良好體驗
@@ -111,9 +102,7 @@ description: allen0099 的履歷，後端／維運工程師。
 
 ## 學歷
 
-### 淡江大學 資訊工程學系 — 工學學士
-
-2021 年 6 月畢業
+### 淡江大學 資訊工程學系 — 工學學士 <small>2021 年 6 月畢業</small>
 
 ## 證照
 
